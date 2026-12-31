@@ -2,7 +2,7 @@
 
 A Python model of the Dobot CR3A six-joint robot arm. It works out where the gripper is, finds the joint angles needed to reach a target, and plans a smooth pick-and-place motion.
 
-![Pick-and-place simulation](figures/pick_place.gif)
+![Pick-and-place simulation](figures/pick-and-place-dark.gif)
 
 ## Results (simulated)
 
@@ -21,7 +21,13 @@ A Python model of the Dobot CR3A six-joint robot arm. It works out where the gri
 - **Motion planning:** cubic, quintic and trapezoidal profiles
 - **Analysis:** singular poses and reachable workspace
 
+### Where the arm can reach
+
 ![Reachable workspace](figures/fig4_workspace.png)
+
+### Joint motion during the task
+
+![Joint angles, speeds and accuracy](figures/fig7_pickplace_results.png)
 
 ## Run it
 
